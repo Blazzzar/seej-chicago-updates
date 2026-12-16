@@ -1,0 +1,24 @@
+{
+	"name": "SeeJ Chicago",
+	"slug": "seej-chicago",
+	"homepage": "https://github.com/Blazzzar/seej-chicago",
+	"channels": {
+		"beta": {
+			"version": "0.1.0-beta.1",
+			"requires": "5.5",
+			"tested": "6.8",
+			"requires_php": "8.1",
+			"download_url": "https://blazzzar.github.io/seej-chicago-updates/zips/seej-chicago-v0.1.0-beta.1.zip",
+			"sections": {
+				"changelog": "<h4>0.1.0-beta.1</h4><p>First version: the /chicago/ page, listings gathered from public Chicago sources, and band alerts by email.</p>"
+			}
+		}
+	},
+	"releases": [
+		{
+			"version": "0.1.0-beta.1",
+			"released": "2026-12-16",
+			"download_url": "https://blazzzar.github.io/seej-chicago-updates/zips/seej-chicago-v0.1.0-beta.1.zip"
+		}
+	]
+}
