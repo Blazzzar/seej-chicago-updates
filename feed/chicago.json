@@ -2170,6 +2170,113 @@
    "venue": "Rosenthal Fine Art",
    "url": "https://www.chicagogallerynews.com/events",
    "source": "Chicago Gallery News"
+  },
+  {
+   "id": "sparkling-queen-new-years-eve-2026-12-31",
+   "cat": "music",
+   "title": "Sparkling Queen!: New Year's Eve",
+   "start": "2026-12-31",
+   "time": "9:00 PM",
+   "venue": "Metro (whole building)",
+   "hood": "Wrigleyville",
+   "url": "https://metrochicago.com/event/sparking-queen-new-years-eve/all-building-event/chicago-illinois/",
+   "source": "Email: Metro"
+  },
+  {
+   "id": "queen-gman-tavern-2027-01-10",
+   "cat": "music",
+   "title": "Queen! at Gman Tavern",
+   "start": "2027-01-10",
+   "venue": "Gman Tavern",
+   "hood": "Wrigleyville",
+   "url": "https://metrochicago.com/",
+   "desc": "Few tickets left as of mid-December.",
+   "source": "Email: Metro"
+  },
+  {
+   "id": "format-x-frqncy-2027-01-15",
+   "cat": "music",
+   "title": "Format x FRQNCY",
+   "start": "2027-01-15",
+   "time": "10:00 PM",
+   "venue": "Metro (whole building)",
+   "hood": "Wrigleyville",
+   "url": "https://metrochicago.com/event/format-x-frqncy/all-building-event/chicago-illinois/",
+   "source": "Email: Metro"
+  },
+  {
+   "id": "the-tossers-2027-03-12",
+   "cat": "music",
+   "title": "The Tossers",
+   "start": "2027-03-12",
+   "time": "7:30 PM",
+   "venue": "Metro",
+   "hood": "Wrigleyville",
+   "price": "$20 advance, $25 day of show",
+   "url": "https://metrochicago.com/event/the-tossers-2/metro-chicago/chicago-illinois/",
+   "desc": "St. Patrick's Day celebration.",
+   "artists": [
+    "The Tossers"
+   ],
+   "source": "Email: Metro"
+  },
+  {
+   "id": "gang-of-youths-2027-03-27",
+   "cat": "music",
+   "title": "Gang of Youths",
+   "start": "2027-03-27",
+   "time": "8:00 PM",
+   "venue": "Vic Theatre",
+   "hood": "Lakeview",
+   "url": "https://www.jamusa.com/events/detail/gang-of-youths-1695546",
+   "desc": "With The Sophs.",
+   "artists": [
+    "Gang of Youths",
+    "The Sophs"
+   ],
+   "source": "Email: Metro"
+  },
+  {
+   "id": "delivery-gman-tavern-2027-04-09",
+   "cat": "music",
+   "title": "Delivery",
+   "start": "2027-04-09",
+   "venue": "Gman Tavern",
+   "hood": "Wrigleyville",
+   "url": "https://metrochicago.com/",
+   "desc": "Garage punk from Melbourne.",
+   "artists": [
+    "Delivery"
+   ],
+   "source": "Email: Metro"
+  },
+  {
+   "id": "john-splithoff-2027-04-24",
+   "cat": "music",
+   "title": "John Splithoff",
+   "start": "2027-04-24",
+   "time": "8:00 PM",
+   "venue": "Metro",
+   "hood": "Wrigleyville",
+   "url": "https://metrochicago.com/event/john-splithoff/metro-chicago/chicago-illinois/",
+   "desc": "Few tickets left as of mid-December.",
+   "artists": [
+    "John Splithoff"
+   ],
+   "source": "Email: Metro"
+  },
+  {
+   "id": "earth-tongue-2027-06-27",
+   "cat": "music",
+   "title": "Earth Tongue",
+   "start": "2027-06-27",
+   "venue": "The Empty Bottle",
+   "hood": "Ukrainian Village",
+   "url": "https://earthtongue.co.nz/tickets",
+   "artists": [
+    "Earth Tongue"
+   ],
+   "source": "Email: Bandcamp"
   }
  ],
  "restaurants": [
