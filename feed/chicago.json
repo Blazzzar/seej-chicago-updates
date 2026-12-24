@@ -1,674 +1,6 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-24",
  "events": [
-  {
-   "id": "cherry-poppin-daddies-2026-12-17",
-   "cat": "music",
-   "title": "Cherry Poppin' Daddies",
-   "start": "2026-12-17",
-   "time": "7:30 PM",
-   "venue": "Des Plaines Theatre",
-   "city": "Des Plaines, IL",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Cherry Poppin' Daddies"
-   ]
-  },
-  {
-   "id": "cso-handel-s-messiah-2026-12-17",
-   "cat": "music",
-   "title": "CSO: Handel's Messiah",
-   "start": "2026-12-17",
-   "time": "7:30 PM",
-   "venue": "Symphony Center",
-   "hood": "Loop",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide"
-  },
-  {
-   "id": "choir-choir-choir-2026-12-17",
-   "cat": "music",
-   "title": "Choir! Choir! Choir!",
-   "start": "2026-12-17",
-   "time": "7:30 PM",
-   "venue": "Vic Theatre",
-   "hood": "Lakeview",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Choir! Choir! Choir!"
-   ]
-  },
-  {
-   "id": "los-lobos-backyard-tire-fire-2026-12-17",
-   "cat": "music",
-   "title": "Los Lobos & Backyard Tire Fire",
-   "start": "2026-12-17",
-   "time": "7:30 PM",
-   "venue": "City Winery Chicago",
-   "hood": "West Loop",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Los Lobos",
-    "Backyard Tire Fire"
-   ]
-  },
-  {
-   "id": "dave-specter-s-cool-azul-organ-trio-2026-12-17",
-   "cat": "music",
-   "title": "Dave Specter's Cool Azul Organ Trio",
-   "start": "2026-12-17",
-   "time": "8:00 PM",
-   "venue": "SPACE",
-   "city": "Evanston, IL",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Dave Specter's Cool Azul Organ Trio"
-   ]
-  },
-  {
-   "id": "dogs-in-a-pile-2026-12-17",
-   "cat": "music",
-   "title": "Dogs In A Pile",
-   "start": "2026-12-17",
-   "time": "8:00 PM",
-   "venue": "Garcia's Chicago",
-   "hood": "West Loop",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Dogs In A Pile"
-   ]
-  },
-  {
-   "id": "greylan-james-2026-12-17",
-   "cat": "music",
-   "title": "Greylan James",
-   "start": "2026-12-17",
-   "time": "8:00 PM",
-   "venue": "Carol's Pub",
-   "hood": "Uptown",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide"
-  },
-  {
-   "id": "joey-j-saye-2026-12-17",
-   "cat": "music",
-   "title": "Joey J. Saye",
-   "start": "2026-12-17",
-   "time": "8:30 PM",
-   "venue": "Rosa's Lounge",
-   "hood": "Logan Square",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Joey J. Saye"
-   ]
-  },
-  {
-   "id": "cso-handel-s-messiah-2026-12-18",
-   "cat": "music",
-   "title": "CSO: Handel's Messiah",
-   "start": "2026-12-18",
-   "time": "1:30 PM",
-   "venue": "Symphony Center",
-   "hood": "Loop",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide"
-  },
-  {
-   "id": "into-it-over-it-2026-12-18",
-   "cat": "music",
-   "title": "Into It. Over It.",
-   "start": "2026-12-18",
-   "time": "5:30 PM",
-   "venue": "House of Blues Chicago",
-   "hood": "River North",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Into It. Over It."
-   ]
-  },
-  {
-   "id": "friendship-2026-12-18",
-   "cat": "music",
-   "title": "Friendship",
-   "start": "2026-12-18",
-   "time": "7:00 PM",
-   "venue": "SPACE",
-   "city": "Evanston, IL",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Friendship"
-   ]
-  },
-  {
-   "id": "svdden-death-2026-12-18",
-   "cat": "music",
-   "title": "Svdden Death",
-   "start": "2026-12-18",
-   "time": "7:00 PM",
-   "venue": "The Salt Shed (Indoors)",
-   "hood": "West Town",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Svdden Death"
-   ]
-  },
-  {
-   "id": "moe-2026-12-18",
-   "cat": "music",
-   "title": "moe.",
-   "start": "2026-12-18",
-   "time": "7:00 PM",
-   "venue": "Garcia's Chicago",
-   "hood": "West Loop",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "moe."
-   ]
-  },
-  {
-   "id": "cso-merry-merry-chicago-2026-12-18",
-   "cat": "music",
-   "title": "CSO: Merry, Merry Chicago",
-   "start": "2026-12-18",
-   "time": "7:30 PM",
-   "venue": "Symphony Center",
-   "hood": "Loop",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide"
-  },
-  {
-   "id": "dogs-in-a-pile-2026-12-18",
-   "cat": "music",
-   "title": "Dogs In A Pile",
-   "start": "2026-12-18",
-   "time": "7:30 PM",
-   "venue": "Thalia Hall",
-   "hood": "Pilsen",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Dogs In A Pile"
-   ]
-  },
-  {
-   "id": "delvon-lamarr-organ-trio-2026-12-18",
-   "cat": "music",
-   "title": "Delvon Lamarr Organ Trio",
-   "start": "2026-12-18",
-   "time": "8:30 PM",
-   "venue": "Reggie's Rock Club",
-   "hood": "South Loop",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Delvon Lamarr Organ Trio"
-   ]
-  },
-  {
-   "id": "tim-warfield-s-jazzy-christmas-2026-12-18",
-   "cat": "music",
-   "title": "Tim Warfield's Jazzy Christmas",
-   "start": "2026-12-18",
-   "time": "8:00 PM",
-   "venue": "Jazz Showcase",
-   "hood": "South Loop",
-   "url": "https://www.jazznearyou.com/chicago/events/tim-warfields-jazzy-christmas-at-jazz-showcase-on-december-18__14259",
-   "source": "JazzNearYou"
-  },
-  {
-   "id": "cash-box-kings-ft-cameron-webb-2026-12-18",
-   "cat": "music",
-   "title": "Cash Box Kings ft. Cameron Webb",
-   "start": "2026-12-18",
-   "time": "9:30 PM",
-   "venue": "Rosa's Lounge",
-   "hood": "Logan Square",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Cash Box Kings",
-    "Cameron Webb"
-   ]
-  },
-  {
-   "id": "hard-country-honky-tonk-ft-the-hoyle-brothers-2026-12-18",
-   "cat": "music",
-   "title": "Hard Country Honky Tonk ft. The Hoyle Brothers",
-   "start": "2026-12-18",
-   "venue": "The Empty Bottle",
-   "hood": "Ukrainian Village",
-   "url": "https://onestowatch.com/live/best-chicago-december-holiday-activities/",
-   "source": "Ones To Watch",
-   "artists": [
-    "Hard Country Honky Tonk",
-    "The Hoyle Brothers"
-   ]
-  },
-  {
-   "id": "puresoul-jazz-soul-christmas-classics-brunch-2026-12-19",
-   "cat": "music",
-   "title": "PureSoul: Jazz & Soul Christmas Classics Brunch",
-   "start": "2026-12-19",
-   "time": "12:00 PM",
-   "venue": "City Winery Chicago",
-   "hood": "West Loop",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide"
-  },
-  {
-   "id": "cso-merry-merry-chicago-2026-12-19",
-   "cat": "music",
-   "title": "CSO: Merry, Merry Chicago",
-   "start": "2026-12-19",
-   "time": "1:00 PM",
-   "venue": "Symphony Center",
-   "hood": "Loop",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide"
-  },
-  {
-   "id": "a-charlie-brown-christmas-with-chris-white-trio-2026-12-19",
-   "cat": "music",
-   "title": "A Charlie Brown Christmas with Chris White Trio",
-   "start": "2026-12-19",
-   "time": "4:30 PM",
-   "venue": "SPACE",
-   "city": "Evanston, IL",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide"
-  },
-  {
-   "id": "tradiciones-de-navidad-2026-12-19",
-   "cat": "music",
-   "title": "Tradiciones de Navidad",
-   "start": "2026-12-19",
-   "time": "7:00 PM",
-   "venue": "Copernicus Center",
-   "hood": "Jefferson Park",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide"
-  },
-  {
-   "id": "moe-2026-12-19",
-   "cat": "music",
-   "title": "moe.",
-   "start": "2026-12-19",
-   "time": "7:00 PM",
-   "venue": "Garcia's Chicago",
-   "hood": "West Loop",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "moe."
-   ]
-  },
-  {
-   "id": "cso-handel-s-messiah-2026-12-19",
-   "cat": "music",
-   "title": "CSO: Handel's Messiah",
-   "start": "2026-12-19",
-   "time": "7:30 PM",
-   "venue": "Symphony Center",
-   "hood": "Loop",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide"
-  },
-  {
-   "id": "ratboys-friko-florry-2026-12-19",
-   "cat": "music",
-   "title": "Ratboys, Friko & Florry",
-   "start": "2026-12-19",
-   "time": "7:30 PM",
-   "venue": "The Salt Shed (Indoors)",
-   "hood": "West Town",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Ratboys",
-    "Friko",
-    "Florry"
-   ]
-  },
-  {
-   "id": "lou-gramm-2026-12-19",
-   "cat": "music",
-   "title": "Lou Gramm",
-   "start": "2026-12-19",
-   "time": "8:00 PM",
-   "venue": "Des Plaines Theatre",
-   "city": "Des Plaines, IL",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Lou Gramm"
-   ]
-  },
-  {
-   "id": "pivot-gang-2026-12-19",
-   "cat": "music",
-   "title": "Pivot Gang",
-   "start": "2026-12-19",
-   "time": "8:00 PM",
-   "venue": "Thalia Hall",
-   "hood": "Pilsen",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Pivot Gang"
-   ]
-  },
-  {
-   "id": "home-alone-2-in-concert-2026-12-19",
-   "cat": "music",
-   "title": "Home Alone 2 in Concert",
-   "start": "2026-12-19",
-   "venue": "Auditorium Theatre",
-   "hood": "Loop",
-   "url": "https://www.chicago-theater.com/dates/2026/12",
-   "source": "Chicago-Theater.com"
-  },
-  {
-   "id": "the-ivan-singh-band-2026-12-19",
-   "cat": "music",
-   "title": "The Ivan Singh Band",
-   "start": "2026-12-19",
-   "time": "9:30 PM",
-   "venue": "Rosa's Lounge",
-   "hood": "Logan Square",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "The Ivan Singh Band"
-   ]
-  },
-  {
-   "id": "nocturna-winter-ball-2026-12-19",
-   "cat": "music",
-   "title": "Nocturna: Winter Ball",
-   "start": "2026-12-19",
-   "time": "10:00 PM",
-   "venue": "Metro",
-   "hood": "Wrigleyville",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide"
-  },
-  {
-   "id": "fox-crossing-stringband-holiday-bluegrass-brunch-2026-12-20",
-   "cat": "music",
-   "title": "Fox Crossing Stringband Holiday Bluegrass Brunch",
-   "start": "2026-12-20",
-   "time": "12:00 PM",
-   "venue": "City Winery Chicago",
-   "hood": "West Loop",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide"
-  },
-  {
-   "id": "cso-merry-merry-chicago-2026-12-20",
-   "cat": "music",
-   "title": "CSO: Merry, Merry Chicago",
-   "start": "2026-12-20",
-   "time": "1:00 PM",
-   "venue": "Symphony Center",
-   "hood": "Loop",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide"
-  },
-  {
-   "id": "the-ides-of-march-christmas-show-2026-12-20",
-   "cat": "music",
-   "title": "The Ides of March Christmas Show",
-   "start": "2026-12-20",
-   "time": "3:00 PM",
-   "venue": "Des Plaines Theatre",
-   "city": "Des Plaines, IL",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide"
-  },
-  {
-   "id": "baby-smoove-2026-12-20",
-   "cat": "music",
-   "title": "Baby Smoove",
-   "start": "2026-12-20",
-   "time": "5:00 PM",
-   "venue": "House of Blues Chicago",
-   "hood": "River North",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Baby Smoove"
-   ]
-  },
-  {
-   "id": "joel-paterson-hi-fi-christmas-2026-12-20",
-   "cat": "music",
-   "title": "Joel Paterson Hi-Fi Christmas",
-   "start": "2026-12-20",
-   "time": "6:00 PM",
-   "venue": "SPACE",
-   "city": "Evanston, IL",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide"
-  },
-  {
-   "id": "mariachi-herencia-de-m-xico-2026-12-20",
-   "cat": "music",
-   "title": "Mariachi Herencia de México",
-   "start": "2026-12-20",
-   "time": "7:00 PM",
-   "venue": "Thalia Hall",
-   "hood": "Pilsen",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Mariachi Herencia de México"
-   ]
-  },
-  {
-   "id": "moe-2026-12-20",
-   "cat": "music",
-   "title": "moe.",
-   "start": "2026-12-20",
-   "time": "7:00 PM",
-   "venue": "Garcia's Chicago",
-   "hood": "West Loop",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "moe."
-   ]
-  },
-  {
-   "id": "bike-routes-2026-12-20",
-   "cat": "music",
-   "title": "Bike Routes",
-   "start": "2026-12-20",
-   "time": "7:30 PM",
-   "venue": "Schubas",
-   "hood": "Lakeview",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Bike Routes"
-   ]
-  },
-  {
-   "id": "oneus-2026-12-20",
-   "cat": "music",
-   "title": "ONEUS",
-   "start": "2026-12-20",
-   "time": "7:30 PM",
-   "venue": "Copernicus Center",
-   "hood": "Jefferson Park",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "ONEUS"
-   ]
-  },
-  {
-   "id": "cso-merry-merry-chicago-2026-12-21",
-   "cat": "music",
-   "title": "CSO: Merry, Merry Chicago",
-   "start": "2026-12-21",
-   "time": "7:30 PM",
-   "venue": "Symphony Center",
-   "hood": "Loop",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide"
-  },
-  {
-   "id": "michael-mcdermott-2026-12-21",
-   "cat": "music",
-   "title": "Michael McDermott",
-   "start": "2026-12-21",
-   "time": "7:30 PM",
-   "venue": "City Winery Chicago",
-   "hood": "West Loop",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Michael McDermott"
-   ]
-  },
-  {
-   "id": "ouray-2026-12-21",
-   "cat": "music",
-   "title": "Ouray",
-   "start": "2026-12-21",
-   "time": "7:30 PM",
-   "venue": "SPACE",
-   "city": "Evanston, IL",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Ouray"
-   ]
-  },
-  {
-   "id": "a-charlie-brown-christmas-with-the-commercialists-2026-12-22",
-   "cat": "music",
-   "title": "A Charlie Brown Christmas with The Commercialists",
-   "start": "2026-12-22",
-   "time": "7:00 PM",
-   "venue": "SPACE",
-   "city": "Evanston, IL",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide"
-  },
-  {
-   "id": "cso-merry-merry-chicago-2026-12-22",
-   "cat": "music",
-   "title": "CSO: Merry, Merry Chicago",
-   "start": "2026-12-22",
-   "time": "7:30 PM",
-   "venue": "Symphony Center",
-   "hood": "Loop",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide"
-  },
-  {
-   "id": "michael-mcdermott-2026-12-22",
-   "cat": "music",
-   "title": "Michael McDermott",
-   "start": "2026-12-22",
-   "time": "7:30 PM",
-   "venue": "City Winery Chicago",
-   "hood": "West Loop",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Michael McDermott"
-   ]
-  },
-  {
-   "id": "frank-catalano-2026-12-22",
-   "cat": "music",
-   "title": "Frank Catalano",
-   "start": "2026-12-22",
-   "time": "8:00 PM",
-   "venue": "Garcia's Chicago",
-   "hood": "West Loop",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Frank Catalano"
-   ]
-  },
-  {
-   "id": "cso-merry-merry-chicago-2026-12-23",
-   "cat": "music",
-   "title": "CSO: Merry, Merry Chicago",
-   "start": "2026-12-23",
-   "time": "1:00 PM",
-   "venue": "Symphony Center",
-   "hood": "Loop",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide"
-  },
-  {
-   "id": "trans-siberian-orchestra-2026-12-23",
-   "cat": "music",
-   "title": "Trans-Siberian Orchestra",
-   "start": "2026-12-23",
-   "time": "2:45 PM",
-   "venue": "Allstate Arena",
-   "city": "Rosemont, IL",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Trans-Siberian Orchestra"
-   ]
-  },
-  {
-   "id": "illegal-smiles-john-prine-tribute-2026-12-23",
-   "cat": "music",
-   "title": "Illegal Smiles: John Prine Tribute",
-   "start": "2026-12-23",
-   "time": "7:30 PM",
-   "venue": "SPACE",
-   "city": "Evanston, IL",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide"
-  },
-  {
-   "id": "michael-mcdermott-2026-12-23",
-   "cat": "music",
-   "title": "Michael McDermott",
-   "start": "2026-12-23",
-   "time": "7:30 PM",
-   "venue": "City Winery Chicago",
-   "hood": "West Loop",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Michael McDermott"
-   ]
-  },
-  {
-   "id": "avantist-2026-12-23",
-   "cat": "music",
-   "title": "Avantist",
-   "start": "2026-12-23",
-   "time": "9:00 PM",
-   "venue": "The Empty Bottle",
-   "hood": "Ukrainian Village",
-   "url": "https://chicagoshowguide.com/concerts/",
-   "source": "Chicago Show Guide",
-   "artists": [
-    "Avantist"
-   ]
-  },
   {
    "id": "terisa-griffin-lady-alma-2026-12-26",
    "cat": "music",
@@ -1687,10 +1019,359 @@
    ]
   },
   {
+   "id": "cso-masterworks-reimagined-2027-01-24",
+   "cat": "music",
+   "title": "CSO: MasterWorks ReImagined",
+   "start": "2027-01-24",
+   "time": "3:00 PM",
+   "venue": "Symphony Center",
+   "hood": "Loop",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide"
+  },
+  {
+   "id": "tommy-goodroad-glass-beagle-2027-01-24",
+   "cat": "music",
+   "title": "Tommy Goodroad & Glass-Beagle",
+   "start": "2027-01-24",
+   "time": "9:00 PM",
+   "venue": "The Empty Bottle",
+   "hood": "Ukrainian Village",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide",
+   "artists": [
+    "Tommy Goodroad",
+    "Glass-Beagle"
+   ]
+  },
+  {
+   "id": "alela-diane-2027-01-25",
+   "cat": "music",
+   "title": "Alela Diane",
+   "start": "2027-01-25",
+   "time": "7:00 PM",
+   "venue": "SPACE",
+   "city": "Evanston, IL",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide",
+   "artists": [
+    "Alela Diane"
+   ]
+  },
+  {
+   "id": "matt-the-electrician-tim-easton-2027-01-26",
+   "cat": "music",
+   "title": "Matt The Electrician & Tim Easton",
+   "start": "2027-01-26",
+   "time": "7:30 PM",
+   "venue": "SPACE",
+   "city": "Evanston, IL",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide",
+   "artists": [
+    "Matt The Electrician",
+    "Tim Easton"
+   ]
+  },
+  {
+   "id": "feeble-little-horse-2027-01-27",
+   "cat": "music",
+   "title": "Feeble Little Horse",
+   "start": "2027-01-27",
+   "time": "7:30 PM",
+   "venue": "Metro",
+   "hood": "Wrigleyville",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide",
+   "artists": [
+    "Feeble Little Horse"
+   ]
+  },
+  {
+   "id": "the-war-and-treaty-2027-01-27",
+   "cat": "music",
+   "title": "The War And Treaty",
+   "start": "2027-01-27",
+   "time": "7:30 PM",
+   "venue": "Thalia Hall",
+   "hood": "Pilsen",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide",
+   "artists": [
+    "The War And Treaty"
+   ]
+  },
+  {
+   "id": "yonder-mountain-string-band-2027-01-27",
+   "cat": "music",
+   "title": "Yonder Mountain String Band",
+   "start": "2027-01-27",
+   "time": "8:00 PM",
+   "venue": "SPACE",
+   "city": "Evanston, IL",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide",
+   "artists": [
+    "Yonder Mountain String Band"
+   ]
+  },
+  {
+   "id": "arrested-development-2027-01-28",
+   "cat": "music",
+   "title": "Arrested Development",
+   "start": "2027-01-28",
+   "time": "6:00 PM",
+   "venue": "City Winery Chicago",
+   "hood": "West Loop",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide",
+   "artists": [
+    "Arrested Development"
+   ]
+  },
+  {
+   "id": "the-red-clay-strays-avery-anna-2027-01-28",
+   "cat": "music",
+   "title": "The Red Clay Strays & Avery Anna",
+   "start": "2027-01-28",
+   "time": "7:00 PM",
+   "venue": "Allstate Arena",
+   "city": "Rosemont, IL",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide",
+   "artists": [
+    "The Red Clay Strays",
+    "Avery Anna"
+   ]
+  },
+  {
+   "id": "babytron-2027-01-28",
+   "cat": "music",
+   "title": "Babytron",
+   "start": "2027-01-28",
+   "time": "8:00 PM",
+   "venue": "Avondale Music Hall",
+   "hood": "Avondale",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide",
+   "artists": [
+    "Babytron"
+   ]
+  },
+  {
+   "id": "mike-mattison-2027-01-28",
+   "cat": "music",
+   "title": "Mike Mattison",
+   "start": "2027-01-28",
+   "time": "8:00 PM",
+   "venue": "Garcia's Chicago",
+   "hood": "West Loop",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide",
+   "artists": [
+    "Mike Mattison"
+   ]
+  },
+  {
+   "id": "yonder-mountain-string-band-2027-01-28",
+   "cat": "music",
+   "title": "Yonder Mountain String Band",
+   "start": "2027-01-28",
+   "time": "8:00 PM",
+   "venue": "SPACE",
+   "city": "Evanston, IL",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide",
+   "artists": [
+    "Yonder Mountain String Band"
+   ]
+  },
+  {
+   "id": "raheem-devaughn-2027-01-29",
+   "cat": "music",
+   "title": "Raheem DeVaughn",
+   "start": "2027-01-29",
+   "time": "6:00 PM",
+   "venue": "City Winery Chicago",
+   "hood": "West Loop",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide",
+   "artists": [
+    "Raheem DeVaughn"
+   ]
+  },
+  {
+   "id": "atomic-habitz-marcus-king-chris-dave-mononeon-2027-01-29",
+   "cat": "music",
+   "title": "Atomic Habitz: Marcus King, Chris Dave & Mononeon",
+   "start": "2027-01-29",
+   "time": "7:00 PM",
+   "venue": "Garcia's Chicago",
+   "hood": "West Loop",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide"
+  },
+  {
+   "id": "infected-mushroom-2027-01-29",
+   "cat": "music",
+   "title": "Infected Mushroom",
+   "start": "2027-01-29",
+   "time": "7:00 PM",
+   "venue": "House of Blues Chicago",
+   "hood": "River North",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide",
+   "artists": [
+    "Infected Mushroom"
+   ]
+  },
+  {
+   "id": "cso-west-side-story-film-with-orchestra-2027-01-29",
+   "cat": "music",
+   "title": "CSO: West Side Story, Film with Orchestra",
+   "start": "2027-01-29",
+   "time": "7:30 PM",
+   "venue": "Symphony Center",
+   "hood": "Loop",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide"
+  },
+  {
+   "id": "st-julien-2027-01-29",
+   "cat": "music",
+   "title": "St. Julien",
+   "start": "2027-01-29",
+   "time": "8:00 PM",
+   "venue": "Subterranean",
+   "hood": "Wicker Park",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide",
+   "artists": [
+    "St. Julien"
+   ]
+  },
+  {
+   "id": "chromeo-2027-01-29",
+   "cat": "music",
+   "title": "Chromeo",
+   "start": "2027-01-29",
+   "time": "10:00 PM",
+   "venue": "Sound-Bar",
+   "hood": "River North",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide",
+   "artists": [
+    "Chromeo"
+   ]
+  },
+  {
+   "id": "raheem-devaughn-2027-01-30",
+   "cat": "music",
+   "title": "Raheem DeVaughn",
+   "start": "2027-01-30",
+   "time": "6:00 PM",
+   "venue": "City Winery Chicago",
+   "hood": "West Loop",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide",
+   "artists": [
+    "Raheem DeVaughn"
+   ]
+  },
+  {
+   "id": "atomic-habitz-marcus-king-chris-dave-mononeon-2027-01-30",
+   "cat": "music",
+   "title": "Atomic Habitz: Marcus King, Chris Dave & Mononeon",
+   "start": "2027-01-30",
+   "time": "7:00 PM",
+   "venue": "Garcia's Chicago",
+   "hood": "West Loop",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide"
+  },
+  {
+   "id": "cso-west-side-story-film-with-orchestra-2027-01-30",
+   "cat": "music",
+   "title": "CSO: West Side Story, Film with Orchestra",
+   "start": "2027-01-30",
+   "time": "7:30 PM",
+   "venue": "Symphony Center",
+   "hood": "Loop",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide"
+  },
+  {
+   "id": "richard-thompson-band-2027-01-30",
+   "cat": "music",
+   "title": "Richard Thompson Band",
+   "start": "2027-01-30",
+   "time": "7:30 PM",
+   "venue": "Vic Theatre",
+   "hood": "Lakeview",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide",
+   "artists": [
+    "Richard Thompson Band"
+   ]
+  },
+  {
+   "id": "wicked-part-one-in-concert-2027-01-30",
+   "cat": "music",
+   "title": "Wicked: Part One in Concert",
+   "start": "2027-01-30",
+   "time": "7:30 PM",
+   "venue": "Auditorium Theatre",
+   "hood": "Loop",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide"
+  },
+  {
+   "id": "standing-on-the-corner-2027-01-30",
+   "cat": "music",
+   "title": "Standing On The Corner",
+   "start": "2027-01-30",
+   "time": "8:00 PM",
+   "venue": "Ramova Theatre",
+   "hood": "Bridgeport",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide",
+   "artists": [
+    "Standing On The Corner"
+   ]
+  },
+  {
+   "id": "the-hip-abduction-2027-01-30",
+   "cat": "music",
+   "title": "The Hip Abduction",
+   "start": "2027-01-30",
+   "time": "8:00 PM",
+   "venue": "Park West",
+   "hood": "Lincoln Park",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide",
+   "artists": [
+    "The Hip Abduction"
+   ]
+  },
+  {
+   "id": "mitsuko-uchida-2027-01-31",
+   "cat": "music",
+   "title": "Mitsuko Uchida",
+   "start": "2027-01-31",
+   "time": "3:00 PM",
+   "venue": "Symphony Center",
+   "hood": "Loop",
+   "url": "https://chicagoshowguide.com/concerts/",
+   "source": "Chicago Show Guide",
+   "artists": [
+    "Mitsuko Uchida"
+   ]
+  },
+  {
    "id": "a-christmas-carol-2026-12-17",
    "cat": "stage",
    "title": "A Christmas Carol",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2026-12-31",
    "venue": "Goodman Theatre",
    "hood": "Loop",
@@ -1701,7 +1382,7 @@
    "id": "joffrey-ballet-the-nutcracker-2026-12-17",
    "cat": "stage",
    "title": "Joffrey Ballet: The Nutcracker",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2026-12-27",
    "venue": "Civic Opera House",
    "hood": "Loop",
@@ -1712,7 +1393,7 @@
    "id": "how-the-grinch-stole-christmas-the-musical-2026-12-17",
    "cat": "stage",
    "title": "How the Grinch Stole Christmas! The Musical",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2026-12-27",
    "venue": "Nederlander Theatre",
    "hood": "Loop",
@@ -1723,42 +1404,9 @@
    "id": "manual-cinema-s-christmas-carol-2026-12-18",
    "cat": "stage",
    "title": "Manual Cinema's Christmas Carol",
-   "start": "2026-12-18",
+   "start": "2026-12-24",
    "end": "2026-12-27",
    "venue": "Studebaker Theater",
-   "hood": "Loop",
-   "url": "https://www.theatreinchicago.com/comingsoon.php",
-   "source": "Theatre in Chicago"
-  },
-  {
-   "id": "bluey-s-big-play-2026-12-18",
-   "cat": "stage",
-   "title": "Bluey's Big Play",
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "venue": "Cadillac Palace Theatre",
-   "hood": "Loop",
-   "url": "https://www.theatreinchicago.com/comingsoon.php",
-   "source": "Theatre in Chicago"
-  },
-  {
-   "id": "ballet-chicago-the-nutcracker-2026-12-18",
-   "cat": "stage",
-   "title": "Ballet Chicago: The Nutcracker",
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "venue": "Harris Theater",
-   "hood": "Loop",
-   "url": "https://www.chicago-theater.com/dates/2026/12",
-   "source": "Chicago-Theater.com"
-  },
-  {
-   "id": "e-faye-friends-a-holiday-cabaret-2026-12-18",
-   "cat": "stage",
-   "title": "E. Faye & Friends: A Holiday Cabaret",
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "venue": "Goodman Theatre",
    "hood": "Loop",
    "url": "https://www.theatreinchicago.com/comingsoon.php",
    "source": "Theatre in Chicago"
@@ -1767,7 +1415,7 @@
    "id": "the-rose-is-off-the-bloom-2026-12-18",
    "cat": "stage",
    "title": "The Rose is Off the Bloom",
-   "start": "2026-12-18",
+   "start": "2026-12-24",
    "end": "2027-01-17",
    "venue": "Beautown Cabaret at The Labyrinth Club",
    "url": "https://www.theatreinchicago.com/comingsoon.php",
@@ -1777,7 +1425,7 @@
    "id": "the-sound-of-music-2026-12-22",
    "cat": "stage",
    "title": "The Sound of Music",
-   "start": "2026-12-22",
+   "start": "2026-12-24",
    "end": "2026-12-27",
    "venue": "Cadillac Palace Theatre",
    "hood": "Loop",
@@ -1788,7 +1436,7 @@
    "id": "it-s-a-wonderful-life-a-live-radio-play-2026-12-17",
    "cat": "stage",
    "title": "It's A Wonderful Life: A Live Radio Play",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2026-12-31",
    "venue": "Athenaeum Theater",
    "hood": "Lakeview",
@@ -1796,21 +1444,10 @@
    "source": "Chicago-Theater.com"
   },
   {
-   "id": "jacob-marley-s-christmas-carol-2026-12-17",
-   "cat": "stage",
-   "title": "Jacob Marley's Christmas Carol",
-   "start": "2026-12-17",
-   "end": "2026-12-20",
-   "venue": "Lifeline Theatre",
-   "hood": "Rogers Park",
-   "url": "https://www.chicago-theater.com/dates/2026/12",
-   "source": "Chicago-Theater.com"
-  },
-  {
    "id": "drunk-christmas-carol-2026-12-17",
    "cat": "stage",
    "title": "Drunk Christmas Carol",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2027-01-03",
    "venue": "The Lion Theatre",
    "hood": "Loop",
@@ -1821,7 +1458,7 @@
    "id": "drunk-shakespeare-2026-12-17",
    "cat": "stage",
    "title": "Drunk Shakespeare",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2026-12-31",
    "venue": "The Lion Theatre",
    "hood": "Loop",
@@ -1832,7 +1469,7 @@
    "id": "vape-the-grease-parody-2026-12-17",
    "cat": "stage",
    "title": "Vape! The Grease Parody",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2027-01-03",
    "venue": "Apollo Theater",
    "hood": "Lincoln Park",
@@ -1843,7 +1480,7 @@
    "id": "the-infinite-wrench-2026-12-17",
    "cat": "stage",
    "title": "The Infinite Wrench",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2026-12-27",
    "venue": "The Neo-Futurists",
    "hood": "Andersonville",
@@ -1854,43 +1491,10 @@
    "id": "second-city-mainstage-2026-12-17",
    "cat": "stage",
    "title": "Second City Mainstage",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2026-12-31",
    "venue": "The Second City",
    "hood": "Old Town",
-   "url": "https://onestowatch.com/live/best-chicago-december-holiday-activities/",
-   "source": "Ones To Watch"
-  },
-  {
-   "id": "a-midsummer-night-s-dream-2026-12-17",
-   "cat": "stage",
-   "title": "A Midsummer Night's Dream",
-   "start": "2026-12-17",
-   "end": "2026-12-20",
-   "venue": "Chicago Shakespeare Theater",
-   "hood": "Navy Pier",
-   "url": "https://onestowatch.com/live/best-chicago-december-holiday-activities/",
-   "source": "Ones To Watch"
-  },
-  {
-   "id": "potted-potter-2026-12-17",
-   "cat": "stage",
-   "title": "Potted Potter",
-   "start": "2026-12-17",
-   "end": "2026-12-20",
-   "venue": "Broadway Playhouse",
-   "hood": "Streeterville",
-   "url": "https://onestowatch.com/live/best-chicago-december-holiday-activities/",
-   "source": "Ones To Watch"
-  },
-  {
-   "id": "the-other-cinderella-2026-12-18",
-   "cat": "stage",
-   "title": "The Other Cinderella",
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "venue": "Black Ensemble Theater",
-   "hood": "Uptown",
    "url": "https://onestowatch.com/live/best-chicago-december-holiday-activities/",
    "source": "Ones To Watch"
   },
@@ -2049,19 +1653,6 @@
    "source": "Theatre in Chicago"
   },
   {
-   "id": "blind-wolf-comedy-2026-12-23",
-   "cat": "stage",
-   "title": "Blind Wolf Comedy",
-   "start": "2026-12-23",
-   "time": "8:00 PM",
-   "venue": "Blind Wolf Speakeasy",
-   "hood": "Lakeview",
-   "price": "Free",
-   "url": "https://www.timeout.com/chicago/events-calendar/december-events-calendar",
-   "desc": "Weekly Wednesday show; reserve on Instagram. Also Dec 30.",
-   "source": "Time Out"
-  },
-  {
    "id": "nye-at-chicago-magic-lounge-2026-12-31",
    "cat": "stage",
    "title": "NYE at Chicago Magic Lounge",
@@ -2072,22 +1663,10 @@
    "source": "Choose Chicago"
   },
   {
-   "id": "the-paper-machete-2026-12-19",
-   "cat": "stage",
-   "title": "The Paper Machete",
-   "start": "2026-12-19",
-   "time": "Afternoon",
-   "venue": "Green Mill",
-   "hood": "Uptown",
-   "url": "https://www.timeout.com/chicago/events-calendar/december-events-calendar",
-   "desc": "Weekly live magazine of news and comedy. Also Dec 26.",
-   "source": "Time Out"
-  },
-  {
    "id": "mary-cassatt-after-impressionism-2026-12-17",
    "cat": "art",
    "title": "Mary Cassatt: After Impressionism",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2027-01-03",
    "venue": "Art Institute of Chicago",
    "hood": "Loop",
@@ -2099,7 +1678,7 @@
    "id": "neapolitan-cr-che-2026-12-17",
    "cat": "art",
    "title": "Neapolitan Crèche",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2027-01-04",
    "venue": "Art Institute of Chicago",
    "hood": "Loop",
@@ -2111,7 +1690,7 @@
    "id": "rashid-johnson-a-poem-for-deep-thinkers-2026-12-17",
    "cat": "art",
    "title": "Rashid Johnson: A Poem for Deep Thinkers",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2027-04-25",
    "venue": "MCA Chicago",
    "hood": "Streeterville",
@@ -2123,7 +1702,7 @@
    "id": "paris-in-black-2026-12-17",
    "cat": "art",
    "title": "Paris in Black",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2027-02-28",
    "venue": "DuSable Black History Museum",
    "hood": "Washington Park",
@@ -2135,7 +1714,7 @@
    "id": "cutting-and-pasting-a-world-the-paper-craft-of-henry-darger-2026-12-17",
    "cat": "art",
    "title": "Cutting and Pasting a World: The Paper Craft of Henry Darger",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2027-01-31",
    "venue": "Intuit Art Museum",
    "hood": "West Town",
@@ -2146,7 +1725,7 @@
    "id": "emma-stebbins-carving-out-history-2026-12-17",
    "cat": "art",
    "title": "Emma Stebbins: Carving Out History",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2027-04-18",
    "venue": "Driehaus Museum",
    "hood": "River North",
@@ -2157,7 +1736,7 @@
    "id": "the-odyssey-reimagined-2026-12-17",
    "cat": "art",
    "title": "The Odyssey Reimagined",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2026-12-31",
    "venue": "National Hellenic Museum",
    "hood": "Greektown",
@@ -2169,7 +1748,7 @@
    "id": "flyway-city-architecture-for-a-flourishing-ecosystem-2026-12-17",
    "cat": "art",
    "title": "Flyway City: Architecture for a Flourishing Ecosystem",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2027-01-03",
    "venue": "Chicago Architecture Center",
    "hood": "Loop",
@@ -2181,7 +1760,7 @@
    "id": "art-on-the-mart-2026-12-17",
    "cat": "art",
    "title": "ART on THE MART",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2026-12-31",
    "venue": "Riverwalk, Wells to Franklin",
    "hood": "River North",
@@ -2190,106 +1769,10 @@
    "source": "Time Out"
   },
   {
-   "id": "inner-worlds-kusama-saint-phalle-bauermeister-2026-12-17",
-   "cat": "art",
-   "title": "Inner Worlds: Kusama, Saint Phalle, Bauermeister",
-   "start": "2026-12-17",
-   "end": "2026-12-19",
-   "venue": "Wrightwood 659",
-   "hood": "Lincoln Park",
-   "url": "https://www.timeout.com/chicago/events-calendar/december-events-calendar",
-   "desc": "Includes two Kusama Infinity Mirror Rooms. Closing Saturday.",
-   "source": "Time Out"
-  },
-  {
-   "id": "if-emmett-till-lived-2026-12-17",
-   "cat": "art",
-   "title": "If Emmett Till Lived",
-   "start": "2026-12-17",
-   "end": "2026-12-19",
-   "venue": "Museum of Contemporary Photography",
-   "hood": "Loop",
-   "url": "https://www.timeout.com/chicago/events-calendar/december-events-calendar",
-   "desc": "Closing Saturday.",
-   "source": "Time Out"
-  },
-  {
-   "id": "jaume-plensa-beyond-silence-2026-12-17",
-   "cat": "art",
-   "title": "Jaume Plensa: Beyond Silence",
-   "start": "2026-12-17",
-   "end": "2026-12-19",
-   "venue": "GRAY",
-   "hood": "West Loop",
-   "url": "https://www.chicagogallerynews.com/events",
-   "desc": "Closing Saturday.",
-   "source": "Chicago Gallery News"
-  },
-  {
-   "id": "miller-shellabarger-always-now-2026-12-17",
-   "cat": "art",
-   "title": "Miller & Shellabarger: Always Now",
-   "start": "2026-12-17",
-   "end": "2026-12-19",
-   "venue": "Western Exhibitions",
-   "hood": "West Loop",
-   "url": "https://www.chicagogallerynews.com/events",
-   "desc": "Closing Saturday.",
-   "source": "Chicago Gallery News"
-  },
-  {
-   "id": "paul-nudd-plasticakes-and-gore-orbs-2026-12-17",
-   "cat": "art",
-   "title": "Paul Nudd: Plasticakes and Gore Orbs",
-   "start": "2026-12-17",
-   "end": "2026-12-19",
-   "venue": "Western Exhibitions",
-   "hood": "West Loop",
-   "url": "https://www.chicagogallerynews.com/events",
-   "desc": "Closing Saturday.",
-   "source": "Chicago Gallery News"
-  },
-  {
-   "id": "dianna-frid-stanzas-2026-12-17",
-   "cat": "art",
-   "title": "Dianna Frid: Stanzas",
-   "start": "2026-12-17",
-   "end": "2026-12-19",
-   "venue": "PATRON",
-   "hood": "West Town",
-   "url": "https://www.chicagogallerynews.com/events",
-   "desc": "Closing Saturday.",
-   "source": "Chicago Gallery News"
-  },
-  {
-   "id": "common-formation-a-salvo-by-selva-aparicio-2026-12-17",
-   "cat": "art",
-   "title": "Common Formation / A salvo by Selva Aparicio",
-   "start": "2026-12-17",
-   "end": "2026-12-19",
-   "venue": "Volume Gallery",
-   "hood": "West Town",
-   "url": "https://www.chicagogallerynews.com/events",
-   "desc": "Closing Saturday.",
-   "source": "Chicago Gallery News"
-  },
-  {
-   "id": "mernet-larsen-situational-awareness-2026-12-17",
-   "cat": "art",
-   "title": "Mernet Larsen: Situational Awareness",
-   "start": "2026-12-17",
-   "end": "2026-12-18",
-   "venue": "The Arts Club of Chicago",
-   "hood": "Streeterville",
-   "url": "https://www.chicagogallerynews.com/events",
-   "desc": "Closing Friday. Free.",
-   "source": "Chicago Gallery News"
-  },
-  {
    "id": "tony-lewis-the-long-and-short-of-it-2026-12-17",
    "cat": "art",
    "title": "Tony Lewis: The Long and Short of It",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2027-02-28",
    "venue": "The Renaissance Society",
    "hood": "Hyde Park",
@@ -2301,7 +1784,7 @@
    "id": "impressive-textiles-printing-on-fabric-2026-12-17",
    "cat": "art",
    "title": "Impressive Textiles: Printing on Fabric",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2027-01-31",
    "venue": "Newberry Library",
    "hood": "Near North",
@@ -2313,33 +1796,13 @@
    "id": "theater-of-the-mind-by-david-byrne-2026-12-17",
    "cat": "art",
    "title": "Theater of the Mind by David Byrne",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2027-01-27",
    "venue": "Reid Murdoch Building",
    "hood": "River North",
    "url": "https://www.choosechicago.com/blog/special-events/things-to-do-in-chicago-this-weekend/",
    "desc": "Immersive walk-through; sessions daily.",
    "source": "Time Out"
-  },
-  {
-   "id": "figure-drawing-material-bodies-2026-12-17",
-   "cat": "art",
-   "title": "Figure Drawing: Material Bodies",
-   "start": "2026-12-17",
-   "time": "6:00 PM",
-   "venue": "Oliva Gallery",
-   "url": "https://www.chicagogallerynews.com/events",
-   "source": "Chicago Gallery News"
-  },
-  {
-   "id": "closing-reception-material-bodies-identities-in-clay-2026-12-19",
-   "cat": "art",
-   "title": "Closing reception: Material Bodies, Identities in Clay",
-   "start": "2026-12-19",
-   "time": "5:00 PM",
-   "venue": "Oliva Gallery",
-   "url": "https://www.chicagogallerynews.com/events",
-   "source": "Chicago Gallery News"
   },
   {
    "id": "wicker-park-first-fridays-gallery-walk-2027-01-01",
@@ -2358,7 +1821,7 @@
    "id": "zoolights-2026-12-17",
    "cat": "other",
    "title": "ZooLights",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2027-01-03",
    "time": "4:30–9 PM",
    "venue": "Lincoln Park Zoo",
@@ -2371,7 +1834,7 @@
    "id": "christkindlmarket-2026-12-17",
    "cat": "other",
    "title": "Christkindlmarket",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2026-12-24",
    "time": "11 AM–8 PM (9 PM Fri–Sat)",
    "venue": "Daley Plaza",
@@ -2384,7 +1847,7 @@
    "id": "winterland-at-gallagher-way-2026-12-17",
    "cat": "other",
    "title": "Winterland at Gallagher Way",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2026-12-31",
    "venue": "Gallagher Way",
    "hood": "Wrigleyville",
@@ -2396,7 +1859,7 @@
    "id": "lightscape-2026-12-17",
    "cat": "other",
    "title": "Lightscape",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2027-01-03",
    "time": "Evenings",
    "venue": "Chicago Botanic Garden",
@@ -2408,7 +1871,7 @@
    "id": "christmas-around-the-world-2026-12-17",
    "cat": "other",
    "title": "Christmas Around the World",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2027-01-03",
    "venue": "Museum of Science and Industry",
    "hood": "Hyde Park",
@@ -2420,7 +1883,7 @@
    "id": "celestia-2026-12-17",
    "cat": "other",
    "title": "Celestia",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2027-01-31",
    "venue": "St. Vincent de Paul Church",
    "hood": "Lincoln Park",
@@ -2432,7 +1895,7 @@
    "id": "wintrust-winter-wonderfest-2026-12-17",
    "cat": "other",
    "title": "Wintrust Winter WonderFest",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2027-01-03",
    "venue": "Navy Pier",
    "hood": "Streeterville",
@@ -2444,7 +1907,7 @@
    "id": "maggie-daley-park-skating-ribbon-2026-12-17",
    "cat": "other",
    "title": "Maggie Daley Park Skating Ribbon",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2027-03-07",
    "venue": "Maggie Daley Park",
    "hood": "Loop",
@@ -2456,7 +1919,7 @@
    "id": "mariah-carey-s-holiday-bar-2026-12-17",
    "cat": "other",
    "title": "Mariah Carey's Holiday Bar",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2026-12-31",
    "venue": "Experience 868",
    "hood": "River North",
@@ -2468,7 +1931,7 @@
    "id": "pok-mon-fossil-museum-2026-12-17",
    "cat": "other",
    "title": "Pokémon Fossil Museum",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2027-04-11",
    "venue": "Field Museum",
    "hood": "Museum Campus",
@@ -2479,49 +1942,13 @@
    "id": "anne-frank-the-exhibition-2026-12-17",
    "cat": "other",
    "title": "Anne Frank The Exhibition",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2027-01-31",
    "venue": "Museum of Science and Industry",
    "hood": "Hyde Park",
    "url": "https://www.timeout.com/chicago/events-calendar/december-events-calendar",
    "desc": "Recreated Secret Annex.",
    "source": "Time Out"
-  },
-  {
-   "id": "jingle-cruise-2026-12-17",
-   "cat": "other",
-   "title": "Jingle Cruise",
-   "start": "2026-12-17",
-   "end": "2026-12-20",
-   "venue": "Chicago's First Lady Cruises",
-   "hood": "Loop",
-   "url": "https://www.choosechicago.com/blog/special-events/things-to-do-in-chicago-this-weekend/",
-   "desc": "Holiday boat ride on the river.",
-   "source": "Choose Chicago"
-  },
-  {
-   "id": "renegade-craft-fair-2026-12-18",
-   "cat": "other",
-   "title": "Renegade Craft Fair",
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "venue": "Bridgeport Art Center",
-   "hood": "Bridgeport",
-   "url": "https://www.timeout.com/chicago/events-calendar/december-events-calendar",
-   "desc": "170+ maker booths.",
-   "source": "Time Out"
-  },
-  {
-   "id": "winter-fireworks-at-navy-pier-2026-12-19",
-   "cat": "other",
-   "title": "Winter Fireworks at Navy Pier",
-   "start": "2026-12-19",
-   "time": "Saturday night",
-   "venue": "Navy Pier",
-   "hood": "Streeterville",
-   "price": "Free",
-   "url": "https://www.choosechicago.com/blog/special-events/things-to-do-in-chicago-this-weekend/",
-   "source": "Choose Chicago"
   },
   {
    "id": "winter-fireworks-at-navy-pier-2026-12-26",
@@ -2562,7 +1989,7 @@
    "id": "iconic-foods-of-chicago-food-tour-2026-12-17",
    "cat": "food",
    "title": "Iconic Foods of Chicago Food Tour",
-   "start": "2026-12-17",
+   "start": "2026-12-24",
    "end": "2027-01-09",
    "time": "Select dates",
    "venue": "Starts at Lou Malnati's, 439 N. Wells",
@@ -2602,6 +2029,147 @@
    "url": "https://www.choosechicago.com/events-and-shows/new-years-eve-guide/",
    "desc": "Michelin-starred tasting menu with wine pairing.",
    "source": "Choose Chicago"
+  },
+  {
+   "id": "winter-flower-show-2026-12-24",
+   "cat": "other",
+   "title": "Winter Flower Show",
+   "start": "2026-12-24",
+   "end": "2027-01-10",
+   "venue": "Garfield Park Conservatory",
+   "hood": "Garfield Park",
+   "price": "Free for Chicago residents",
+   "url": "https://www.choosechicago.com/blog/special-events/30-things-to-do-in-chicago-this-january/",
+   "source": "Choose Chicago"
+  },
+  {
+   "id": "holiday-magic-2026-12-24",
+   "cat": "other",
+   "title": "Holiday Magic",
+   "start": "2026-12-24",
+   "end": "2027-01-03",
+   "time": "Select evenings",
+   "venue": "Brookfield Zoo",
+   "city": "Brookfield, IL",
+   "price": "From $29.95",
+   "url": "https://www.choosechicago.com/blog/special-events/30-things-to-do-in-chicago-this-january/",
+   "desc": "Millions of lights and light tunnels.",
+   "source": "Choose Chicago"
+  },
+  {
+   "id": "jack-frost-christmas-pop-up-2026-12-24",
+   "cat": "other",
+   "title": "Jack Frost Christmas Pop-Up",
+   "start": "2026-12-24",
+   "end": "2027-01-03",
+   "venue": "170 N. Green St.",
+   "hood": "Fulton Market",
+   "url": "https://www.choosechicago.com/blog/special-events/30-things-to-do-in-chicago-this-january/",
+   "desc": "Skating, a light maze, shopping.",
+   "source": "Choose Chicago"
+  },
+  {
+   "id": "light-of-christmas-drive-thru-2026-12-24",
+   "cat": "other",
+   "title": "Light of Christmas Drive Thru",
+   "start": "2026-12-24",
+   "end": "2027-01-03",
+   "time": "Evenings",
+   "venue": "Rate Field",
+   "hood": "Bridgeport",
+   "price": "From $29.99",
+   "url": "https://www.choosechicago.com/blog/special-events/30-things-to-do-in-chicago-this-january/",
+   "source": "Choose Chicago"
+  },
+  {
+   "id": "chicago-river-new-year-s-eve-fireworks-2026-12-31",
+   "cat": "other",
+   "title": "Chicago River New Year's Eve fireworks",
+   "start": "2026-12-31",
+   "time": "Midnight",
+   "venue": "Chicago Riverwalk",
+   "hood": "Loop",
+   "price": "Free",
+   "url": "https://www.choosechicago.com/blog/special-events/30-things-to-do-in-chicago-this-january/",
+   "desc": "Best seen from Upper Wacker Drive.",
+   "source": "Choose Chicago"
+  },
+  {
+   "id": "du-kwanzaa-celebration-2026-12-29",
+   "cat": "other",
+   "title": "Du Kwanzaa Celebration",
+   "start": "2026-12-29",
+   "venue": "DuSable Black History Museum",
+   "hood": "Washington Park",
+   "price": "Free",
+   "url": "https://www.choosechicago.com/blog/special-events/30-things-to-do-in-chicago-this-january/",
+   "source": "Choose Chicago"
+  },
+  {
+   "id": "ice-skating-at-parkway-bank-park-2026-12-24",
+   "cat": "other",
+   "title": "Ice skating at Parkway Bank Park",
+   "start": "2026-12-24",
+   "end": "2027-01-31",
+   "venue": "Parkway Bank Park",
+   "city": "Rosemont, IL",
+   "price": "Free; skates $8",
+   "url": "https://www.timeout.com/chicago/events-calendar/december-events-calendar",
+   "source": "Time Out"
+  },
+  {
+   "id": "brendan-fernandes-inaction-performance-2027-01-05",
+   "cat": "art",
+   "title": "Brendan Fernandes: Inaction (performance)",
+   "start": "2027-01-05",
+   "time": "5:00 PM",
+   "venue": "MCA Chicago",
+   "hood": "Streeterville",
+   "url": "https://www.chicagogallerynews.com/events",
+   "source": "Chicago Gallery News"
+  },
+  {
+   "id": "collecting-stories-new-acquisitions-at-the-newberry-2026-12-24",
+   "cat": "art",
+   "title": "Collecting Stories: New Acquisitions at the Newberry",
+   "start": "2026-12-24",
+   "end": "2027-01-02",
+   "venue": "Newberry Library",
+   "hood": "Near North",
+   "price": "Free",
+   "url": "https://www.chicagogallerynews.com/events",
+   "source": "Chicago Gallery News"
+  },
+  {
+   "id": "little-but-bold-2026-2026-12-24",
+   "cat": "art",
+   "title": "Little, but Bold 2026",
+   "start": "2026-12-24",
+   "end": "2027-01-02",
+   "venue": "Chicago Sculpture International",
+   "url": "https://www.chicagogallerynews.com/events",
+   "source": "Chicago Gallery News"
+  },
+  {
+   "id": "chicago-alliance-of-visual-artists-year-end-exhibition-2026-12-24",
+   "cat": "art",
+   "title": "Chicago Alliance of Visual Artists: Year-End Exhibition",
+   "start": "2026-12-24",
+   "end": "2027-01-01",
+   "venue": "Bridgeport Art Center",
+   "hood": "Bridgeport",
+   "url": "https://www.chicagogallerynews.com/events",
+   "source": "Chicago Gallery News"
+  },
+  {
+   "id": "the-pop-generation-american-art-masters-2026-12-24",
+   "cat": "art",
+   "title": "The POP Generation: American Art Masters",
+   "start": "2026-12-24",
+   "end": "2026-12-31",
+   "venue": "Rosenthal Fine Art",
+   "url": "https://www.chicagogallerynews.com/events",
+   "source": "Chicago Gallery News"
   }
  ],
  "restaurants": [
