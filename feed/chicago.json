@@ -2277,6 +2277,124 @@
     "Earth Tongue"
    ],
    "source": "Email: Bandcamp"
+  },
+  {
+   "id": "gman-new-years-eve-2026-12-31",
+   "cat": "music",
+   "title": "Gman New Year's Eve",
+   "start": "2026-12-31",
+   "time": "8:00 PM",
+   "venue": "Gman Tavern",
+   "hood": "Wrigleyville",
+   "price": "Free with RSVP",
+   "url": "https://gmantavern.com/event/gman-new-years-eve/",
+   "desc": "Featuring Karaoke by Chance.",
+   "source": "Email: Metro"
+  },
+  {
+   "id": "for-frankie-2027-01-17",
+   "cat": "music",
+   "title": "For Frankie",
+   "start": "2027-01-17",
+   "time": "9:00 PM",
+   "venue": "Metro (whole building)",
+   "hood": "Wrigleyville",
+   "url": "https://metrochicago.com/event/for-frankie-2/all-building-event/chicago-illinois/",
+   "desc": "Celebration of Frankie Knuckles with David Morales, CTRLZORA, Steve Miggedy Maestro, Michael Serafini and Shaun J Wright. Benefits the Frankie Knuckles Foundation.",
+   "artists": [
+    "David Morales",
+    "CTRLZORA",
+    "Steve Miggedy Maestro",
+    "Michael Serafini",
+    "Shaun J Wright"
+   ],
+   "source": "Email: Metro"
+  },
+  {
+   "id": "cant-feel-my-face-2027-01-22",
+   "cat": "music",
+   "title": "Can't Feel My Face: 2010s Dance Party",
+   "start": "2027-01-22",
+   "time": "10:00 PM",
+   "venue": "Metro",
+   "hood": "Wrigleyville",
+   "url": "https://metrochicago.com/event/cant-feel-my-face-2010s-dance-party/metro-chicago/chicago-illinois/",
+   "source": "Email: Metro"
+  },
+  {
+   "id": "clarion-2027-01-28",
+   "cat": "music",
+   "title": "Clarion",
+   "start": "2027-01-28",
+   "time": "6:30 PM",
+   "venue": "Metro",
+   "hood": "Wrigleyville",
+   "url": "https://metrochicago.com/event/clarion/metro-chicago/chicago-illinois/",
+   "desc": "With Cheerleader Roadkill, OK Cool and This House is Creaking.",
+   "artists": [
+    "Clarion",
+    "Cheerleader Roadkill",
+    "OK Cool",
+    "This House is Creaking"
+   ],
+   "source": "Email: Metro"
+  },
+  {
+   "id": "sons-of-the-silent-age-2027-01-30",
+   "cat": "music",
+   "title": "Sons Of The Silent Age: Bowie 80",
+   "start": "2027-01-30",
+   "time": "7:00 PM",
+   "venue": "Metro",
+   "hood": "Wrigleyville",
+   "url": "https://metrochicago.com/event/sons-of-the-silent-age-bowie-80-strung-out-on-heavens-high/metro-chicago/chicago-illinois/",
+   "desc": "With special guests Michael Shannon and Jason Narducy.",
+   "artists": [
+    "Sons Of The Silent Age",
+    "Michael Shannon",
+    "Jason Narducy"
+   ],
+   "source": "Email: Metro"
+  },
+  {
+   "id": "second-hand-news-2027-02-06",
+   "cat": "music",
+   "title": "Second Hand News",
+   "start": "2027-02-06",
+   "time": "8:00 PM",
+   "venue": "Metro",
+   "hood": "Wrigleyville",
+   "url": "https://metrochicago.com/event/second-hand-news-2/metro-chicago/chicago-illinois/",
+   "desc": "50th anniversary of Fleetwood Mac's Rumours.",
+   "artists": [
+    "Second Hand News"
+   ],
+   "source": "Email: Metro"
+  },
+  {
+   "id": "james-marriott-2027-02-18",
+   "cat": "music",
+   "title": "James Marriott",
+   "start": "2027-02-18",
+   "time": "7:30 PM",
+   "venue": "Metro",
+   "hood": "Wrigleyville",
+   "url": "https://metrochicago.com/event/james-marriott/metro-chicago/chicago-illinois/",
+   "artists": [
+    "James Marriott"
+   ],
+   "source": "Email: Metro"
+  },
+  {
+   "id": "afrobeats-to-the-world-2027-03-05",
+   "cat": "music",
+   "title": "Afrobeats to the World!",
+   "start": "2027-03-05",
+   "time": "9:00 PM",
+   "venue": "Metro",
+   "hood": "Wrigleyville",
+   "url": "https://metrochicago.com/event/afrobeats-to-the-world-3/metro-chicago/chicago-illinois/",
+   "source": "Email: Metro"
   }
  ],
  "restaurants": [
